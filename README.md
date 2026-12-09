@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="./docs/icon.svg" alt="Librarian Logo" width="150"/>
+    <img src="./docs/circle.svg" alt="Librarian Logo" width="150"/>
 </p>
 
 <h1 align="center">Librarian</h1>
