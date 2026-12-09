@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{% block title %}Librarian{% endblock %}</title>
-    {# Brand asset lives at docs/icon.svg; it's exposed under static/ via a
+    {# Brand asset lives at docs/circle.svg; it's exposed under static/ via a
        committed symlink in dev and a real copy baked in at Docker build time
        (see Dockerfile). SVG favicons are honoured by all current browsers. #}
     <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='brand/logo.svg') }}" />
