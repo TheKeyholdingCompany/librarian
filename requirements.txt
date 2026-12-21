@@ -6,5 +6,5 @@ psycopg[binary]>=3.3.10
 python-dotenv>=1.2.4
 email_validator
 boto3>=1.45.3
-Authlib>=1.9.11
+Authlib>=1.9.12
 requests>=2.34.2
